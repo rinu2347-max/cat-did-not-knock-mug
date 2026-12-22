@@ -255,7 +255,7 @@ def draw():
     # steam curls above the spill
     for x0, ph in ((250, 0.0), (330, 1.6), (410, 3.0)):
         bezier((x0, 700), (x0 - 26, 648), (x0 + 26, 604), (x0 - 6, 548),
-               9, (255, 255, 255))
+               9, (238, 246, 248))  # pale steam, visible on tile and wall
 
     # --- Wet paw-print trail: big, dark, leading from spill to the cat ---
     paw(436, 870, 40, -0.16, COFFEE_D)
